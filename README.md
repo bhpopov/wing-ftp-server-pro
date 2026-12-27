@@ -62,3 +62,4 @@ Turn on the event log and set a retention policy on day one. Every problem I hav
 Wing FTP Server Pro is a product of Wing Software Technologies. This page is an independent interview-style write-up and is not affiliated with or endorsed by the vendor. Feature availability and behavior can differ between releases.
 
 <!-- m:30d42b3ac7 -->
+
